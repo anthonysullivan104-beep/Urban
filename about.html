@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Anthony Willis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="dot"></span>
+        <span class="brand-text">Anthony Willis</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="navlist">
+          <li><a class="pill" href="index.html">Home</a></li>
+          <li><a class="pill" href="projects.html">Projects</a></li>
+          <li><a class="pill active" href="about.html">About</a></li>
+          <li><a class="pill" href="resume.html">Resume</a></li>
+          <li><a class="pill" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container about">
+    <figure class="about-media">
+      <img src="images/about-anthony.jpg" alt="Anthony Willis running Cross Country for SUNY New Paltz" class="about-photo" />
+      <figcaption class="about-caption">
+        Racing for SUNY New Paltz — distance running taught me pacing and momentum.
+      </figcaption>
+    </figure>
+
+    <article class="about-copy">
+      <h1>About Anthony Willis</h1>
+
+      <p>
+        I’m a <strong>Geography major</strong> concentrating in <strong>Urban Planning</strong> at SUNY New Paltz, where I also compete as a member of the <strong>Cross Country team</strong>. Running has shaped the way I think: pacing, discipline, and steady improvement all translate into how I approach city systems, long-term planning, and community development.
+      </p>
+
+      <p>
+        My work explores how city layouts influence <strong>access</strong> to education, transportation, public space, and opportunity. I focus heavily on the long-term effects of <strong>redlining</strong> and other historical housing policies—how these decisions still shape modern cities through uneven investment, environmental risk, and unequal mobility. These patterns don’t just exist in the past; they show up today in neighborhood heat exposure, air quality disparities, transit availability, and life expectancy differences.
+      </p>
+
+      <p>
+        I’m especially interested in how planners can use <strong>mapping, data visualization, and zoning tools</strong> to create more equitable outcomes. Good planning isn’t just about designing buildings or streets—it’s about designing <strong>fair access</strong> to the things people rely on: housing, safety, transportation, and opportunity. My goal is to use design, research, and community-based planning to repair past inequities and support <strong>sustainable, future-focused neighborhoods</strong>.
+      </p>
+
+      <p>
+        Beyond academics, I’m inspired by cities that successfully blend <strong>architecture, culture, and mobility</strong>, and I’m fascinated by how small shifts—such as adding bike lanes, improving bus frequency, or redesigning a public plaza—can transform how people experience their neighborhood.
+      </p>
+
+      <div class="about-facts">
+        <div><span class="label">School:</span> SUNY New Paltz</div>
+        <div><span class="label">Major:</span> Geography (Urban Planning)</div>
+        <div><span class="label">Team:</span> Cross Country</div>
+        <div><span class="label">Interests:</span> Redlining, climate adaptation, transit equity</div>
+      </div>
+    </article>
+
+    <aside class="about-callout">
+      <p><strong>Why this site?</strong>  
+      It visualizes how historical redlining still impacts city planning today.</p>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Anthony Willis · Web Page Design</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+

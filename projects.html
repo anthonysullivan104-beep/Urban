@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Anthony Willis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="dot"></span>
+        <span class="brand-text">Anthony Willis</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="navlist">
+          <li><a class="pill" href="index.html">Home</a></li>
+          <li><a class="pill active" href="projects.html">Projects</a></li>
+          <li><a class="pill" href="about.html">About</a></li>
+          <li><a class="pill" href="resume.html">Resume</a></li>
+          <li><a class="pill" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="projects-shell">
+    <header class="projects-heading">
+      <h1>Projects Page</h1>
+      <p class="projects-sub">Analysis, architecture, and redlining visual studies.</p>
+    </header>
+
+    <section class="thumb-grid">
+
+      <article class="thumb-card">
+        <div class="thumb-pic">
+          <img src="images/sunset-street.jpg" />
+        </div>
+        <h3>Redlining & Main Streets</h3>
+        <p>Historic mortgage “security” grades shaped where capital could flow.</p>
+      </article>
+
+      <article class="thumb-card">
+        <div class="thumb-pic">
+          <img src="images/mountain-town.jpg" />
+        </div>
+        <h3>Urban Form & Topography</h3>
+        <p>Architecture meets terrain — blocks bend to valleys and views.</p>
+      </article>
+
+      <article class="thumb-card">
+        <div class="thumb-pic">
+          <img src="images/project-arch.png" />
+        </div>
+        <h3>Architecture Study</h3>
+        <p>Linework and grids echo drafting conventions and block rhythm.</p>
+      </article>
+
+      <article class="thumb-card">
+        <div class="thumb-pic">
+          <img src="images/project-philly-map.jpg" />
+        </div>
+        <h3>HOLC Map Analysis</h3>
+        <p>Historic policy lines created long-term environmental outcomes.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Anthony Willis · Web Page Design</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+
